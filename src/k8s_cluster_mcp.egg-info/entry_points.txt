@@ -1,0 +1,2 @@
+[console_scripts]
+k8s-cluster-mcp = k8s_cluster_mcp.server:main

@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: k8s-cluster-mcp
+Version: 0.1.0
+Summary: Comprehensive Kubernetes MCP server — 35 read-only inspection tools
+Requires-Python: >=3.10
+Requires-Dist: mcp[cli]>=1.3.0
+Requires-Dist: kubernetes>=29.0.0
